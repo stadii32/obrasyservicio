@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="whatsapp.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Obras y Servicios</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #003973, #00c6ff);
+            color: white;
+        }
+
+        header {
+            padding: 40px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.25);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header h2 {
+            font-size: 1.5em;
+            margin-top: 10px;
+            color: #ffd700;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .servicios {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            width: 250px;
+            border-radius: 15px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .card h3 {
+            color: #ffd700;
+        }
+
+        button {
+            margin-top: 40px;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            background: #ffd700;
+            color: #003973;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #001f3f;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Obras y Servicios</h1>
+        <h2>Hacemos Averías 24 Horas</h2>
+    </header>
+
+    <section>
+        <h2>¿Por qué elegirnos?</h2>
+        <p>
+            Somos especialistas en reparaciones urgentes, mantenimiento y soluciones rápidas.
+            Trabajamos día y noche para que tu problema desaparezca.
+        </p>
+
+        <div class="servicios">
+            <div class="card">
+                <h3>Fontanería</h3>
+                <p>Fugas, tuberías, averías urgentes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Electricidad</h3>
+                <p>Cortocircuitos, instalaciones y reparaciones.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mantenimiento</h3>
+                <p>Servicios integrales para hogares y empresas.</p>
+            </div>
+        </div>
+<a href="tel:+34632260989">
+    <button>
+        Llámanos Ahora
+    </button>
+</a>
+
+           </section>
+
+    <footer>
+        <p>
+            © 2026 Obras y Servicios |
+            <a href="#" onclick="mostrarHorario()">Servicio 24 Horas</a>
+        </p>
+    </footer>
+
+    <script>
+        
+        function mostrarHorario() {
+            alert("⏰ Trabajamos 24 horas al día, 7 días a la semana.\nEmergencias sin excusas.");
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBRAS Y SERVICIOS | Construcción Profesional</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<style>
+body {
+    background-image: url('yuy.jpg'); 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    /* background-position: center; }
+</style>
+
+<header class="header">
+  <div class="container top-bar">
+    <div class="logo">
+      <img src="assets/logo.svg" alt="OBRAS Y SERVICIOS">
+      <div>
+        <strong>OBRAS</strong><br>
+        <span>Y SERVICIOS</span>
+      </div>
+    </div>
+    <nav class="menu">
+      <ul>
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#presupuesto">Presupuesto</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="hero">
+
+    <h1>Construcción y Reformas Profesionales</h1>
+    <p>Calidad · Seriedad · Garantía</p>
+    <button onclick="document.getElementById('presupuesto').scrollIntoView({behavior:'smooth'})">Solicitar Presupuesto</button>
+  </div>
+</header>
+
+<section id="servicios" class="section">
+ <div class="grid">  
+ <div class="card"><h2>Nuestro Servicios:</h2>
+    </div>
+<div class="grid">
+    <div class="card">Reformas Integrales</div>
+    <div class="card">Construcción</div>
+    <div class="card">Electricidad & Fontanería</div>
+    <div class="card">Pintura y Acabados</div>
+  </div>
+</section>
+
+<section id="presupuesto" class="section dark">
+
+  <h2>Ahora Puedes Hacerte Tu Presupuesto Online.</h2>
+  <div class="robot">
+    <input id="nombre" placeholder="Nombre del cliente">
+    <input id="metros" type="number" placeholder="Metros cuadrados">
+    <select id="servicio">
+      <option value="600">Reforma básica</option>
+      <option value="900">Reforma medio</option>
+<option value="1200">Reforma premium</option>
+      <option value="3000">Construcción completa</option>
+<option value="10">Pintura</option>
+<option value="90">Electridad Punto de luz sencillo</option>
+<option value="">Electridad Toma coriente 220V</option>
+<option value="250">Fontanería</option>
+    </select>
+    <button onclick="calcular()"><b>GENERAR PRESUPUESTO</b></button>
+    <div id="resultado" class="resultado">—</div>
+  </div>
+
+</section>
+
+<section id="contacto" class="section">
+<div class="grid">  
+ <div class="card"><h2>Contacto:</h2>
+    </div>
+
+<div class="grid">
+    <div class="card"><p>Telefono:</p> 
+<p>+34 632 260 989</p></div>
+    <div class="card">Email:
+ obrasyservicios@gmail.com</div>
+    <div class="card"><p>Ubicacion:</p>
+ <p>España, Madrid, Villaverde Alto, Calle Talco 37</div>
+  </div>
+
+</section>
+
+<footer>
+  <div class="container">
+    <p><b>© 2019 OBRAS Y SERVICIOS · España</b></p>
+   <p><b><a href="indexx.html">URGENCIAS</a></p></b>
+  </div>
+</footer>
+
+
+<a class="whatsapp" href="https://wa.me/34632260989?text=Hola%20necesito%20una%20avería%20urgente" 
+   target="_blank" 
+   class="whatsapp-float">
+    💬
+</a>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

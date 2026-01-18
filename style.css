@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Helvetica}
+body{background:#0c0c0c;color:#f7f7f7}
+.header{background:#fafafb;color:#200f9e}
+.container{max-width:1200px;margin:auto;padding:20px;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:48px}
+.logo span{font-size:12px;letter-spacing:3px}
+.menu ul{list-style:none;display:flex;gap:20px}
+.menu a{color:#200f9e;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:80px 20px;background-image:url(119.jpg);color:rgb(246, 243, 243)}
+.hero button{margin-top:20px;padding:12px 20px;background:#200f9e;color:white;border:none;cursor:pointer}
+.section{padding:60px 20px;text-align:center}
+.section.dark{background:#f5f3f3;color:rgb(8, 8, 8)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{background:#f9f9f9;color:#200f9e;padding:0px 1px;border-radius:100px;font-weight:bold}
+.section.dark .card{background:#200f9e}
+.robot{max-width:400px;margin:auto}
+.robot input,.robot select{width:100%;padding:12px;margin-bottom:10px}
+.robot button{width:100%;padding:14px;background-image:url(567.jpg);color:#d6d6df;border:none;font-size:16px;cursor:pointer}
+.resultado{margin-top:15px;background:#dfdede;padding:15px;text-align:center}
+.contacto{text-align:center;color:#0f0f0f;font-size:18px}
+footer{background:#fdfcfd;color:#200f9e;text-align:center;padding:20px}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#f7f7f7;color:rgb(250, 4, 4);font-size:30px;padding:16px;border-radius:50%;text-decoration:none;box-shadow:0 10px 25px rgba(242, 3, 3, 0.99)}
+
